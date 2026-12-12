@@ -109,15 +109,15 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
 
     <article class="sec" id="s2" data-reveal>
       <h2><span class="n">02</span>مفيش إعلانات ولا تحليلات</h2>
-      <p>التطبيق مفيش فيه إعلانات، ومفيش فيه أدوات تتبع أو مكتبة بتبعت معلومات استخدامك لأي طرف تالت. ومفيش أي بيانات بتتباع أو بتتشارك مع طرف تالت.</p>
+      <p>التطبيق مفيش فيه إعلانات، ومفيش فيه أدوات تتبع أو مكتبة بتبعت معلومات استخدامك لأي طرف تالت. ومفيش بيع للبيانات.</p>
     </article>
 
     <article class="sec" id="s3" data-reveal>
       <h2><span class="n">03</span>الإنترنت والمجموعات</h2>
       <p>ستوداميك بيشتغل أوفلاين. الإنترنت بيتستخدم بس لتسجيل الدخول بجوجل، والمجموعات على Firebase، والنسخ الاحتياطي والاسترجاع من Google Drive.</p>
       <ul>
-        <li><b>تسجيل الدخول بجوجل:</b> بناخد من حسابك الاسم والصورة والإيميل، وبيتخزنوا في Firebase (Firestore) — قاعدة بيانات من جوجل — عشان مجموعتك تتعرف عليك.</li>
-        <li><b>ساعات مذاكرتك اللي بتشاركها:</b> بتتخزن في Firestore وبتظهر لأعضاء مجموعتك، زي ما بتشوف جلساتهم وترتيبهم.</li>
+        <li><b>تسجيل الدخول بجوجل:</b> خدمة Firebase بتتعامل مع تسجيل الدخول وبيانات البروفايل للمجموعات. سجلات جلساتك بالتفصيل مش بتترفع للمجموعات.</li>
+        <li><b>بيانات المجموعة:</b> إجمالي دقايق المذاكرة الشهرية وحالة المذاكرة وبيانات البروفايل بتتخزن في Firestore لأعضاء المجموعة.</li>
         <li><b>لو المجموعات مقفولة:</b> مشاركة المجموعة بتقف، لكن النسخ على درايف ممكن يفضل شغّال لو إنت بتستخدمه.</li>
       </ul>
       <p class="callout">مفيش أي طلب شبكة تاني. أسعار أو محتوى من أي نوع مش بيتجاب من أي مكان.</p>
@@ -128,7 +128,7 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <p>النسخة الاحتياطية طريقتين، وإنت اللي بتختار:</p>
       <ul>
         <li><b>(أ) حفظ يدوي:</b> التطبيق بيفتح منتقي ملفات أندرويد وإنت بتختار مكان الحفظ بنفسك، والتطبيق بيكتب ملف JSON. والاسترجاع بنفس الطريقة.</li>
-        <li><b>(ب) رفع تلقائي على Google Drive:</b> بعد تسجيل الدخول بجوجل، التطبيق بيحفظ نسختك في ملف <bdi><code>studamic-backup.json</code></bdi> في مجلد <bdi>Studamic</bdi> على درايفك إنت. لما فيه إنترنت، النسخة بتتحدّث كل ٦ ساعات في الخلفية، وعند فتح التطبيق لو عدّى يوم، وبعد أي جلسة مذاكرة ٢٥ دقيقة أو أكتر. النسخ القديمة بيتضاف تاريخها لاسمها، والتطبيق بيحتفظ بآخر ٣ نسخ بس. على جهاز جديد مفيهوش بيانات، التطبيق بيرجّع أحدث نسخة تلقائيًا بعد تسجيل الدخول. لو فيه شغل على الجهاز، بيسألك الأول. وقبل أي استرجاع، بيحفظ نسخة أمان على الجهاز. التطبيق بيستخدم صلاحية <bdi><code>drive.file</code></bdi>، فبيشوف ملفات النسخ اللي أنشأها بس، مش كل درايفك.</li>
+        <li><b>(ب) رفع تلقائي على Google Drive:</b> بعد تسجيل الدخول بجوجل وتفعيل النسخ التلقائي من الإعدادات، التطبيق بيحفظ نسختك في ملف <bdi><code>studamic-backup.json</code></bdi> في مجلد <bdi>Studamic</bdi> على درايفك إنت. لما فيه إنترنت، النسخة بتتحدّث كل ٦ ساعات في الخلفية، وعند فتح التطبيق لو عدّى يوم، وبعد أي جلسة مذاكرة ٢٥ دقيقة أو أكتر. النسخ القديمة بيتضاف تاريخها لاسمها، والتطبيق بيحتفظ بآخر ٣ نسخ بس. على جهاز جديد مفيهوش بيانات، التطبيق بيرجّع أحدث نسخة تلقائيًا بعد تسجيل الدخول. لو فيه شغل على الجهاز، بيسألك الأول. وقبل أي استرجاع، بيحفظ نسخة أمان على الجهاز. التطبيق بيستخدم صلاحية <bdi><code>drive.file</code></bdi>، فبيشوف ملفات النسخ اللي أنشأها بس، مش كل درايفك.</li>
       </ul>
       <p>مفيش أي رفع لسيرفر تابع للمطور، ومفيش حساب عندنا، ومفيش تحليلات أو تتبّع.</p>
     </article>
@@ -151,7 +151,7 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
 
     <article class="sec" id="s6" data-reveal>
       <h2><span class="n">06</span>مشاركة البيانات مع حد تاني</h2>
-      <p>مفيش بيع ولا تأجير ولا مشاركة لأي بيانات مع أي طرف تالت. الحاجة الوحيدة اللي بتظهر لحد تاني هي اللي إنت بتشاركها بنفسك في مجموعتك: اسمك وصورتك وجلساتك اللي بتشاركها، وده بيظهر لأعضاء المجموعة بس.</p>
+      <p>مفيش بيع ولا تأجير للبيانات. لو اخترت تستخدم المجموعات أو النسخ الاحتياطي، بتتعامل مع خدمات جوجل: Firebase للمجموعات وGoogle Drive للنسخ الاحتياطي. أعضاء مجموعتك يقدروا يشوفوا بيانات البروفايل وإجمالي وقت المذاكرة وحالتها، مش سجل الجلسات.</p>
     </article>
 
     <article class="sec" id="s7" data-reveal>
@@ -185,13 +185,13 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <p>Everything in Studamic is stored on your device: your subjects, sessions, statistics, plan and tasks, and settings. There is no Studamic server, no account with us, and your study data is not uploaded anywhere unless you ask for it.</p>
 
       <h3>2. No ads, no analytics</h3>
-      <p>The app has no ads and no tracking tools or libraries that send usage information to a third party. No data is sold or shared with a third party.</p>
+      <p>The app has no ads and no tracking tools or libraries that send usage information to a third party. We do not sell your data.</p>
 
       <h3>3. Internet and groups</h3>
       <p>Studamic works offline. It only uses the internet for Google sign-in, groups on Firebase, and backup and restore through Google Drive.</p>
       <ul>
-        <li><b>Google sign-in:</b> we take the name, profile picture and email from your account and store them in Firebase (Firestore), Google's database service, so your group can recognise you.</li>
-        <li><b>Study hours you share:</b> they are stored in Firestore and visible to the members of your group, just as you see their sessions and their standing.</li>
+        <li><b>Google sign-in:</b> Firebase handles sign-in and the profile details used for groups. Individual session logs are not uploaded to groups.</li>
+        <li><b>Group data:</b> monthly study minutes, study status, and profile details are stored in Firestore for group members.</li>
         <li><b>With groups off:</b> group sharing stops. Drive backup can still run if you use it.</li>
       </ul>
       <p>There is no other network request of any kind.</p>
@@ -200,7 +200,7 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <p>There are two ways to back up, and you choose:</p>
       <ul>
         <li><b>(a) Manual save:</b> the app opens the Android file picker and you choose where to save; the app writes a JSON file. Restoring works the same way.</li>
-        <li><b>(b) Automatic upload to Google Drive:</b> After Google sign-in, the app saves your backup as <code>studamic-backup.json</code> in the Studamic folder in your own Drive. When online, it updates the backup every six hours in the background, when you open the app after a day has passed, and after a study session of 25 minutes or more. Older copies are dated, and the app keeps only the latest three. On a new phone with no local data, it restores the latest copy automatically after sign-in. If there’s already work on the phone, it asks first. Before any restore, it saves a safety copy on the device. The app uses the <code>drive.file</code> scope, which lets it access the backup files it created, not your entire Drive.</li>
+        <li><b>(b) Automatic upload to Google Drive:</b> After Google sign-in and enabling automatic backups in Settings, the app saves your backup as <code>studamic-backup.json</code> in the Studamic folder in your own Drive. When online, it updates the backup every six hours in the background, when you open the app after a day has passed, and after a study session of 25 minutes or more. Older copies are dated, and the app keeps only the latest three. On a new phone with no local data, it restores the latest copy automatically after sign-in. If there’s already work on the phone, it asks first. Before any restore, it saves a safety copy on the device. The app uses the <code>drive.file</code> scope, which lets it access the backup files it created, not your entire Drive.</li>
       </ul>
       <p>Nothing is uploaded to a server belonging to the developer. There is no account with us, and no analytics or tracking.</p>
 
@@ -218,7 +218,7 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <p>The app runs without any of them, and each one is only enabled when you allow it in your device settings. You can turn any of them off at any time.</p>
 
       <h3>6. Sharing with anyone else</h3>
-      <p>No selling, renting or sharing of any data with any third party. The only thing anyone else sees is what you share yourself in your group: your name, your picture and the sessions you share, visible to the members of that group only.</p>
+      <p>We do not sell or rent your data. If you choose to use groups or backups, those features use Google services: Firebase for groups and Google Drive for backups. Group members can see profile details, total study time and study status, not individual session logs.</p>
 
       <h3>7. Deleting your data</h3>
       <ul>
