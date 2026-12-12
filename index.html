@@ -419,9 +419,9 @@ html[dir="ltr"] .hero h1{overflow-wrap:normal}
 .lf-buttons button[aria-pressed="true"]{color:var(--ink);border-color:color-mix(in srgb,var(--sky) 48%,var(--line));background:color-mix(in srgb,var(--sky) 13%,transparent);font-weight:700}
 .lf-buttons button:focus-visible{outline:2px solid var(--sky);outline-offset:2px}
 footer[data-footer-localized] .footer-app-lockup{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px}
-footer[data-footer-localized] .footer-app-lockup .brand__t > span{display:none}
+footer[data-footer-localized] .footer-app-lockup .brand__t{position:relative}
 footer[data-footer-localized] .footer-app-lockup .brand b{display:block;line-height:1}
-footer[data-footer-localized] .footer-app-lockup .brand b,footer[data-footer-localized] .footer-app-byline{position:relative;inset-block-start:1px}
+footer[data-footer-localized] .footer-app-lockup .brand__t > span{position:absolute;inset-block-start:calc(100% + 3px);inset-inline-start:0;margin-top:0;white-space:nowrap}
 footer[data-footer-localized] .footer-app-byline{color:var(--ink-2);font-size:.82rem;font-weight:600;line-height:1.35;white-space:nowrap}
 footer[data-footer-localized] [data-lf-summary][dir="rtl"]{direction:rtl;text-align:right}
 footer[data-footer-localized] [data-lf-summary][dir="ltr"]{direction:ltr;text-align:left}
