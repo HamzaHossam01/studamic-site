@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>سياسة الخصوصية — Studamic</title>
-<meta name="description" content="سياسة خصوصية تطبيق ستوداميك: بياناتك على جهازك، مفيش سيرفر لستوداميك، مفيش إعلانات ولا تحليلات، والإنترنت بيتستخدم بس لو فعّلت المجموعات وسجّلت دخول بجوجل.">
+<meta name="description" content="سياسة خصوصية تطبيق ستوداميك: بياناتك على جهازك، مفيش سيرفر لستوداميك، مفيش إعلانات ولا تحليلات، والإنترنت لتسجيل الدخول بجوجل والمجموعات والنسخ الاحتياطي والاسترجاع من Google Drive.">
 <meta name="theme-color" content="#0E1013">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -114,11 +114,11 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
 
     <article class="sec" id="s3" data-reveal>
       <h2><span class="n">03</span>الإنترنت والمجموعات</h2>
-      <p>ستوداميك شغّال أوفلاين. الحالة الوحيدة اللي بيستخدم فيها الإنترنت هي <b>المجموعات</b>، ودي بتشتغل بس لو إنت فعّلتها وسجّلت دخول بحسابك على جوجل.</p>
+      <p>ستوداميك بيشتغل أوفلاين. الإنترنت بيتستخدم بس لتسجيل الدخول بجوجل، والمجموعات على Firebase، والنسخ الاحتياطي والاسترجاع من Google Drive.</p>
       <ul>
         <li><b>تسجيل الدخول بجوجل:</b> بناخد من حسابك الاسم والصورة والإيميل، وبيتخزنوا في Firebase (Firestore) — قاعدة بيانات من جوجل — عشان مجموعتك تتعرف عليك.</li>
         <li><b>ساعات مذاكرتك اللي بتشاركها:</b> بتتخزن في Firestore وبتظهر لأعضاء مجموعتك، زي ما بتشوف جلساتهم وترتيبهم.</li>
-        <li><b>لو المجموعات مقفولة:</b> مفيش أي حاجة بتطلع من جهازك، والتطبيق شغال عادي من غير إنترنت.</li>
+        <li><b>لو المجموعات مقفولة:</b> مشاركة المجموعة بتقف، لكن النسخ على درايف ممكن يفضل شغّال لو إنت بتستخدمه.</li>
       </ul>
       <p class="callout">مفيش أي طلب شبكة تاني. أسعار أو محتوى من أي نوع مش بيتجاب من أي مكان.</p>
     </article>
@@ -128,7 +128,7 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <p>النسخة الاحتياطية طريقتين، وإنت اللي بتختار:</p>
       <ul>
         <li><b>(أ) حفظ يدوي:</b> التطبيق بيفتح منتقي ملفات أندرويد وإنت بتختار مكان الحفظ بنفسك، والتطبيق بيكتب ملف JSON. والاسترجاع بنفس الطريقة.</li>
-        <li><b>(ب) رفع تلقائي على Google Drive</b> (اختياري، ولازم إنت تفعّله وتسجّل دخول بجوجل): صلاحية drive.file بس، يعني التطبيق بيشوف الملفات اللي هو أنشأها مش كل الدرايف. بيشتغل كل ٦ ساعات لما يكون فيه إنترنت، وبيرفع ملف JSON واحد في فولدر اسمه Studamic في درايفك، والفولدر ظاهر مش مخفي، والنسخة القديمة بتتمسح فبيفضل ملف واحد.</li>
+        <li><b>(ب) رفع تلقائي على Google Drive:</b> بعد تسجيل الدخول بجوجل، التطبيق بيحفظ نسختك في ملف <bdi><code>studamic-backup.json</code></bdi> في مجلد <bdi>Studamic</bdi> على درايفك إنت. لما فيه إنترنت، النسخة بتتحدّث كل ٦ ساعات في الخلفية، وعند فتح التطبيق لو عدّى يوم، وبعد أي جلسة مذاكرة ٢٥ دقيقة أو أكتر. النسخ القديمة بيتضاف تاريخها لاسمها، والتطبيق بيحتفظ بآخر ٣ نسخ بس. على جهاز جديد مفيهوش بيانات، التطبيق بيرجّع أحدث نسخة تلقائيًا بعد تسجيل الدخول. لو فيه شغل على الجهاز، بيسألك الأول. وقبل أي استرجاع، بيحفظ نسخة أمان على الجهاز. التطبيق بيستخدم صلاحية <bdi><code>drive.file</code></bdi>، فبيشوف ملفات النسخ اللي أنشأها بس، مش كل درايفك.</li>
       </ul>
       <p>مفيش أي رفع لسيرفر تابع للمطور، ومفيش حساب عندنا، ومفيش تحليلات أو تتبّع.</p>
     </article>
@@ -159,7 +159,7 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <ul>
         <li><b>على الجهاز:</b> مسح بيانات التطبيق من إعدادات أندرويد، أو مسح التطبيق نفسه، بيمسح كل حاجة — المواد والجلسات والإحصائيات والإعدادات.</li>
         <li><b>المجموعات:</b> تسجيل الخروج بيوقف المشاركة. ولو عايز بياناتك اللي اتخزنت للمجموعات تتمسح، ابعت إيميل من نفس حساب جوجل واطلب ده، وهتتمسح.</li>
-        <li><b>النسخة الاحتياطية:</b> الملف اللي إنت حفظته بتمسحه من المكان اللي حفظته فيه.</li>
+        <li><b>النسخة الاحتياطية:</b> امسح أي نسخة يدوية من المكان اللي حفظتها فيه، وامسح نسخ درايف من مجلد Studamic في درايفك.</li>
       </ul>
     </article>
 
@@ -188,11 +188,11 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <p>The app has no ads and no tracking tools or libraries that send usage information to a third party. No data is sold or shared with a third party.</p>
 
       <h3>3. Internet and groups</h3>
-      <p>Studamic works offline. The only case in which it uses the internet is <b>Groups</b>, and that only works if you enable it and sign in with your Google account.</p>
+      <p>Studamic works offline. It only uses the internet for Google sign-in, groups on Firebase, and backup and restore through Google Drive.</p>
       <ul>
         <li><b>Google sign-in:</b> we take the name, profile picture and email from your account and store them in Firebase (Firestore), Google's database service, so your group can recognise you.</li>
         <li><b>Study hours you share:</b> they are stored in Firestore and visible to the members of your group, just as you see their sessions and their standing.</li>
-        <li><b>With groups off:</b> nothing leaves your device, and the app runs without internet.</li>
+        <li><b>With groups off:</b> group sharing stops. Drive backup can still run if you use it.</li>
       </ul>
       <p>There is no other network request of any kind.</p>
 
@@ -200,7 +200,7 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <p>There are two ways to back up, and you choose:</p>
       <ul>
         <li><b>(a) Manual save:</b> the app opens the Android file picker and you choose where to save; the app writes a JSON file. Restoring works the same way.</li>
-        <li><b>(b) Automatic upload to Google Drive</b> (optional; you have to turn it on and sign in with Google): with the drive.file scope only, meaning the app sees the files it created, not your whole Drive. It runs every 6 hours when there is internet, uploads one JSON file into a folder called Studamic in your Drive, the folder is visible rather than hidden, and the older copy is deleted so one file remains.</li>
+        <li><b>(b) Automatic upload to Google Drive:</b> After Google sign-in, the app saves your backup as <code>studamic-backup.json</code> in the Studamic folder in your own Drive. When online, it updates the backup every six hours in the background, when you open the app after a day has passed, and after a study session of 25 minutes or more. Older copies are dated, and the app keeps only the latest three. On a new phone with no local data, it restores the latest copy automatically after sign-in. If there’s already work on the phone, it asks first. Before any restore, it saves a safety copy on the device. The app uses the <code>drive.file</code> scope, which lets it access the backup files it created, not your entire Drive.</li>
       </ul>
       <p>Nothing is uploaded to a server belonging to the developer. There is no account with us, and no analytics or tracking.</p>
 
@@ -224,7 +224,7 @@ th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
       <ul>
         <li><b>On the device:</b> clearing the app's data in Android settings, or uninstalling the app, removes everything: subjects, sessions, statistics and settings.</li>
         <li><b>Groups:</b> signing out stops sharing. If you want the data stored for groups removed, email us from the same Google account and it will be deleted.</li>
-        <li><b>Backup:</b> the file you saved is deleted by you, from wherever you saved it.</li>
+        <li><b>Backup:</b> delete manually saved copies from where you saved them. Delete Drive copies from the Studamic folder in your own Google Drive.</li>
       </ul>
 
       <h3>8. Changes to this policy</h3>
