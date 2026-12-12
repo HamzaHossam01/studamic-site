@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>سياسة الخصوصية — Studamic</title>
+<meta name="description" content="سياسة خصوصية تطبيق ستوداميك: بياناتك على جهازك، مفيش سيرفر لستوداميك، مفيش إعلانات ولا تحليلات، والإنترنت بيتستخدم بس لو فعّلت المجموعات وسجّلت دخول بجوجل.">
+<meta name="theme-color" content="#0E1013">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#0E1013; --bg-2:#16191E; --panel:#1D2127; --line:#262B33; --line-2:#303740;
+  --ink:#F2F4F7; --ink-2:#98A1AE; --ink-3:#7C8592;
+  --blue:#1E6BFF; --sky:#7FC4FF; --radius:6px; --ease:cubic-bezier(.22,.61,.36,1);
+  --mono:'JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:'IBM Plex Sans Arabic',system-ui,-apple-system,'Segoe UI',sans-serif;
+  font-size:17px;line-height:1.8;-webkit-font-smoothing:antialiased;
+  background-image:radial-gradient(800px 380px at 88% -8%,rgba(30,107,255,.16),transparent 60%);
+  background-repeat:no-repeat}
+a{color:var(--blue);text-decoration:none;border-bottom:1px solid transparent;transition:border-color .2s var(--ease)}
+a:hover{border-bottom-color:var(--blue)}
+.wrap{width:min(860px,92vw);margin:0 auto}
+.hd{border-bottom:1px solid var(--line);padding:18px 0}
+.hd__in{display:flex;align-items:center;gap:12px}
+.mark{width:32px;height:32px;border-radius:var(--radius);display:grid;place-items:center;flex:none;
+  background:linear-gradient(160deg,var(--blue),#1A5BD9);color:#fff;font-family:var(--mono);font-weight:700}
+.hd b{font-family:var(--mono);font-size:14px;letter-spacing:.14em}
+.hd span{font-size:12px;color:var(--ink-3);margin-inline-start:auto}
+main{padding:clamp(40px,6vw,72px) 0 0}
+.doc__eyebrow{font-family:var(--mono);font-size:12px;letter-spacing:.14em;color:var(--blue)}
+h1{margin:14px 0 0;font-size:clamp(28px,4.6vw,44px);line-height:1.15;letter-spacing:-.02em}
+.doc__meta{margin:14px 0 0;color:var(--ink-3);font-size:14px}
+.doc__lede{margin:22px 0 0;color:var(--ink-2);font-size:17.5px}
+.toc{margin:30px 0 0;padding:18px 20px;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel)}
+.toc p{margin:0 0 10px;font-size:13px;color:var(--ink-3);letter-spacing:.06em}
+.toc ol{margin:0;padding-inline-start:20px;color:var(--ink-2);font-size:15px}
+.toc a{color:var(--ink-2)}
+.toc a:hover{color:var(--ink)}
+.sec{padding:clamp(28px,4vw,40px) 0;border-top:1px solid var(--line);margin-top:clamp(30px,5vw,48px)}
+.sec:first-of-type{margin-top:clamp(30px,5vw,48px)}
+.sec h2{margin:0 0 14px;font-size:clamp(19px,2.6vw,24px);letter-spacing:-.01em}
+.sec h2 .n{font-family:var(--mono);font-size:13px;color:var(--blue);margin-inline-end:10px;letter-spacing:.1em}
+.sec p{margin:0 0 14px;color:var(--ink-2)}
+.sec p:last-child{margin-bottom:0}
+.sec ul{margin:0 0 14px;padding-inline-start:20px;color:var(--ink-2)}
+.sec li{margin:8px 0}
+.sec b{color:var(--ink);font-weight:600}
+.callout{border-inline-start:2px solid var(--blue);padding:2px 0 2px 16px;padding-inline-start:16px;
+  background:linear-gradient(90deg,rgba(30,107,255,.09),transparent);border-radius:0 var(--radius) var(--radius) 0}
+table{width:100%;border-collapse:collapse;margin:6px 0 6px;font-size:15.5px}
+th,td{text-align:start;padding:11px 10px;border-bottom:1px solid var(--line);color:var(--ink-2);vertical-align:top}
+th{color:var(--ink);font-weight:600;font-size:14px;letter-spacing:.02em}
+.en{direction:ltr;text-align:left;border-top:1px solid var(--line);margin-top:clamp(40px,6vw,64px);
+  padding:clamp(36px,5vw,56px) 0}
+.en h2{font-family:var(--mono);font-size:15px;letter-spacing:.1em;color:var(--blue)}
+.en h3{font-size:19px;margin:26px 0 8px}
+.en p,.en li{color:var(--ink-2);font-size:16px}
+.en ul{padding-left:20px}
+.ft{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--ink-3);font-size:14px}
+.ft__in{display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.ft a{color:var(--ink-2)}
+.back{display:inline-flex;align-items:center;gap:8px;margin-top:26px;font-weight:600}
+[data-reveal]{opacity:0;transform:translateY(14px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+[data-reveal].in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){[data-reveal]{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+
+<header class="hd">
+  <div class="wrap hd__in">
+    <span class="mark" aria-hidden="true">S</span>
+    <b>STUDAMIC</b>
+    <span>سياسة الخصوصية · Privacy Policy</span>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <span class="doc__eyebrow">PRIVACY</span>
+    <h1>سياسة الخصوصية</h1>
+    <p class="doc__meta">آخر تحديث: 12 ديسمبر 2026</p>
+    <p class="doc__lede">الصفحة دي بتقول بالظبط إيه اللي بيحصل في بياناتك جوه ستوداميك: إيه اللي بيتخزن، وفين، وإيه اللي بيطلع من جهازك — وإمتى.</p>
+
+    <nav class="toc" data-reveal>
+      <p>المحتويات</p>
+      <ol>
+        <li><a href="#s1">البيانات بتتخزن فين</a></li>
+        <li><a href="#s2">مفيش إعلانات ولا تحليلات</a></li>
+        <li><a href="#s3">الإنترنت والمجموعات</a></li>
+        <li><a href="#s4">النسخة الاحتياطية</a></li>
+        <li><a href="#s5">الأذونات وليه</a></li>
+        <li><a href="#s6">مشاركة البيانات مع حد تاني</a></li>
+        <li><a href="#s7">حذف بياناتك</a></li>
+        <li><a href="#s8">تغييرات على السياسة</a></li>
+        <li><a href="#s9">التواصل</a></li>
+      </ol>
+    </nav>
+
+    <article class="sec" id="s1" data-reveal>
+      <h2><span class="n">01</span>البيانات بتتخزن فين</h2>
+      <p>كل بياناتك في ستوداميك بتتخزن على جهازك: <b>المواد</b>، <b>الجلسات</b>، <b>الإحصائيات</b>، <b>الخطة والمهام</b>، و<b>الإعدادات</b>. مفيش سيرفر لستوداميك، ومفيش حساب بتعمله عندنا، وبيانات مذاكرتك مش بتترفع لأي مكان من غير ما تطلبها بنفسك.</p>
+    </article>
+
+    <article class="sec" id="s2" data-reveal>
+      <h2><span class="n">02</span>مفيش إعلانات ولا تحليلات</h2>
+      <p>التطبيق مفيش فيه إعلانات، ومفيش فيه أدوات تتبع أو مكتبة بتبعت معلومات استخدامك لأي طرف تالت. ومفيش أي بيانات بتتباع أو بتتشارك مع طرف تالت.</p>
+    </article>
+
+    <article class="sec" id="s3" data-reveal>
+      <h2><span class="n">03</span>الإنترنت والمجموعات</h2>
+      <p>ستوداميك شغّال أوفلاين. الحالة الوحيدة اللي بيستخدم فيها الإنترنت هي <b>المجموعات</b>، ودي بتشتغل بس لو إنت فعّلتها وسجّلت دخول بحسابك على جوجل.</p>
+      <ul>
+        <li><b>تسجيل الدخول بجوجل:</b> بناخد من حسابك الاسم والصورة والإيميل، وبيتخزنوا في Firebase (Firestore) — قاعدة بيانات من جوجل — عشان مجموعتك تتعرف عليك.</li>
+        <li><b>ساعات مذاكرتك اللي بتشاركها:</b> بتتخزن في Firestore وبتظهر لأعضاء مجموعتك، زي ما بتشوف جلساتهم وترتيبهم.</li>
+        <li><b>لو المجموعات مقفولة:</b> مفيش أي حاجة بتطلع من جهازك، والتطبيق شغال عادي من غير إنترنت.</li>
+      </ul>
+      <p class="callout">مفيش أي طلب شبكة تاني. أسعار أو محتوى من أي نوع مش بيتجاب من أي مكان.</p>
+    </article>
+
+    <article class="sec" id="s4" data-reveal>
+      <h2><span class="n">04</span>النسخة الاحتياطية</h2>
+      <p>النسخة الاحتياطية طريقتين، وإنت اللي بتختار:</p>
+      <ul>
+        <li><b>(أ) حفظ يدوي:</b> التطبيق بيفتح منتقي ملفات أندرويد وإنت بتختار مكان الحفظ بنفسك، والتطبيق بيكتب ملف JSON. والاسترجاع بنفس الطريقة.</li>
+        <li><b>(ب) رفع تلقائي على Google Drive</b> (اختياري، ولازم إنت تفعّله وتسجّل دخول بجوجل): صلاحية drive.file بس، يعني التطبيق بيشوف الملفات اللي هو أنشأها مش كل الدرايف. بيشتغل كل ٦ ساعات لما يكون فيه إنترنت، وبيرفع ملف JSON واحد في فولدر اسمه Studamic في درايفك، والفولدر ظاهر مش مخفي، والنسخة القديمة بتتمسح فبيفضل ملف واحد.</li>
+      </ul>
+      <p>مفيش أي رفع لسيرفر تابع للمطور، ومفيش حساب عندنا، ومفيش تحليلات أو تتبّع.</p>
+    </article>
+
+    <article class="sec" id="s5" data-reveal>
+      <h2><span class="n">05</span>الأذونات وليه</h2>
+      <p>التطبيق شغّال من غير أي إذن منها، وكل إذن بيتفعّل لما إنت تسمح بيه:</p>
+      <table>
+        <thead><tr><th>الإذن</th><th>ليه التطبيق بيطلبه</th><th>اختياري؟</th></tr></thead>
+        <tbody>
+          <tr><td>الإشعارات</td><td>تنبيهات الجلسة والتذكيرات</td><td>أيوه</td></tr>
+          <tr><td>إمكانية الوصول</td><td>قفل التطبيقات اللي إنت بتختارها وقت التركيز</td><td>أيوه</td></tr>
+          <tr><td>عدم الإزعاج</td><td>مايجيلكش إشعار وإنت في جلسة</td><td>أيوه</td></tr>
+          <tr><td>التنبيهات الدقيقة</td><td>توقيت الجلسة يبقى مظبوط</td><td>أيوه</td></tr>
+          <tr><td>توفير البطارية</td><td>الجلسة ما تتقطعش في الخلفية</td><td>أيوه</td></tr>
+        </tbody>
+      </table>
+      <p>مفيش إذن بيتفعّل من غير موافقتك من إعدادات الجهاز، وتقدر تقفله في أي وقت من إعدادات أندرويد.</p>
+    </article>
+
+    <article class="sec" id="s6" data-reveal>
+      <h2><span class="n">06</span>مشاركة البيانات مع حد تاني</h2>
+      <p>مفيش بيع ولا تأجير ولا مشاركة لأي بيانات مع أي طرف تالت. الحاجة الوحيدة اللي بتظهر لحد تاني هي اللي إنت بتشاركها بنفسك في مجموعتك: اسمك وصورتك وجلساتك اللي بتشاركها، وده بيظهر لأعضاء المجموعة بس.</p>
+    </article>
+
+    <article class="sec" id="s7" data-reveal>
+      <h2><span class="n">07</span>حذف بياناتك</h2>
+      <ul>
+        <li><b>على الجهاز:</b> مسح بيانات التطبيق من إعدادات أندرويد، أو مسح التطبيق نفسه، بيمسح كل حاجة — المواد والجلسات والإحصائيات والإعدادات.</li>
+        <li><b>المجموعات:</b> تسجيل الخروج بيوقف المشاركة. ولو عايز بياناتك اللي اتخزنت للمجموعات تتمسح، ابعت إيميل من نفس حساب جوجل واطلب ده، وهتتمسح.</li>
+        <li><b>النسخة الاحتياطية:</b> الملف اللي إنت حفظته بتمسحه من المكان اللي حفظته فيه.</li>
+      </ul>
+    </article>
+
+    <article class="sec" id="s8" data-reveal>
+      <h2><span class="n">08</span>تغييرات على السياسة</h2>
+      <p>لو حصل تغيير في طريقة تعامل التطبيق مع البيانات، الصفحة دي هتتحدّث بتاريخ جديد فوق.</p>
+    </article>
+
+    <article class="sec" id="s9" data-reveal>
+      <h2><span class="n">09</span>التواصل</h2>
+      <p>أي سؤال عن الخصوصية أو طلب لحذف بياناتك: <a href="mailto:hamzahossam.apps.dev@gmail.com?subject=Studamic%20privacy">hamzahossam.apps.dev@gmail.com</a></p>
+      <p>لو إنت تحت السن اللي القانون بيحدده لاستخدام الخدمات الرقمية في بلدك، استخدم التطبيق بموافقة ولي أمرك.</p>
+    </article>
+
+    <a class="back" href="./"><span aria-hidden="true">→</span> ارجع للصفحة الرئيسية</a>
+
+    <section class="en" id="en">
+      <h2>PRIVACY POLICY — STUDAMIC</h2>
+      <p style="color:var(--ink-3);font-size:14px">Last updated: 12 December 2026</p>
+      <p>This page states exactly what happens to your data in Studamic: what is stored, where, and what leaves your device, and when.</p>
+
+      <h3>1. Where your data is stored</h3>
+      <p>Everything in Studamic is stored on your device: your subjects, sessions, statistics, plan and tasks, and settings. There is no Studamic server, no account with us, and your study data is not uploaded anywhere unless you ask for it.</p>
+
+      <h3>2. No ads, no analytics</h3>
+      <p>The app has no ads and no tracking tools or libraries that send usage information to a third party. No data is sold or shared with a third party.</p>
+
+      <h3>3. Internet and groups</h3>
+      <p>Studamic works offline. The only case in which it uses the internet is <b>Groups</b>, and that only works if you enable it and sign in with your Google account.</p>
+      <ul>
+        <li><b>Google sign-in:</b> we take the name, profile picture and email from your account and store them in Firebase (Firestore), Google's database service, so your group can recognise you.</li>
+        <li><b>Study hours you share:</b> they are stored in Firestore and visible to the members of your group, just as you see their sessions and their standing.</li>
+        <li><b>With groups off:</b> nothing leaves your device, and the app runs without internet.</li>
+      </ul>
+      <p>There is no other network request of any kind.</p>
+
+      <h3>4. Backup</h3>
+      <p>There are two ways to back up, and you choose:</p>
+      <ul>
+        <li><b>(a) Manual save:</b> the app opens the Android file picker and you choose where to save; the app writes a JSON file. Restoring works the same way.</li>
+        <li><b>(b) Automatic upload to Google Drive</b> (optional; you have to turn it on and sign in with Google): with the drive.file scope only, meaning the app sees the files it created, not your whole Drive. It runs every 6 hours when there is internet, uploads one JSON file into a folder called Studamic in your Drive, the folder is visible rather than hidden, and the older copy is deleted so one file remains.</li>
+      </ul>
+      <p>Nothing is uploaded to a server belonging to the developer. There is no account with us, and no analytics or tracking.</p>
+
+      <h3>5. Permissions and why</h3>
+      <table>
+        <thead><tr><th>Permission</th><th>Why the app asks</th><th>Optional</th></tr></thead>
+        <tbody>
+          <tr><td>Notifications</td><td>Session alerts and reminders</td><td>Yes</td></tr>
+          <tr><td>Accessibility</td><td>Blocking the apps you choose during a focus session</td><td>Yes</td></tr>
+          <tr><td>Do Not Disturb</td><td>No notifications while a session is running</td><td>Yes</td></tr>
+          <tr><td>Exact alarms</td><td>Session timing stays accurate</td><td>Yes</td></tr>
+          <tr><td>Battery optimisation</td><td>The session is not cut off in the background</td><td>Yes</td></tr>
+        </tbody>
+      </table>
+      <p>The app runs without any of them, and each one is only enabled when you allow it in your device settings. You can turn any of them off at any time.</p>
+
+      <h3>6. Sharing with anyone else</h3>
+      <p>No selling, renting or sharing of any data with any third party. The only thing anyone else sees is what you share yourself in your group: your name, your picture and the sessions you share, visible to the members of that group only.</p>
+
+      <h3>7. Deleting your data</h3>
+      <ul>
+        <li><b>On the device:</b> clearing the app's data in Android settings, or uninstalling the app, removes everything: subjects, sessions, statistics and settings.</li>
+        <li><b>Groups:</b> signing out stops sharing. If you want the data stored for groups removed, email us from the same Google account and it will be deleted.</li>
+        <li><b>Backup:</b> the file you saved is deleted by you, from wherever you saved it.</li>
+      </ul>
+
+      <h3>8. Changes to this policy</h3>
+      <p>If the way the app handles data changes, this page will be updated with a new date at the top.</p>
+
+      <h3>9. Contact</h3>
+      <p>Any privacy question, or a request to delete your data: <a href="mailto:hamzahossam.apps.dev@gmail.com?subject=Studamic%20privacy">hamzahossam.apps.dev@gmail.com</a></p>
+      <p>If you are under the age at which digital services can be used without consent in your country, use the app with the consent of a parent or guardian.</p>
+    </section>
+  </div>
+</main>
+
+<footer class="ft">
+  <div class="wrap ft__in">
+    <span class="mark" aria-hidden="true" style="width:26px;height:26px;font-size:13px">S</span>
+    <b style="font-family:var(--mono);font-size:13px;letter-spacing:.12em">STUDAMIC</b>
+    <a href="mailto:hamzahossam.apps.dev@gmail.com?subject=Studamic" style="margin-inline-start:auto">hamzahossam.apps.dev@gmail.com</a>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var els = document.querySelectorAll('[data-reveal]');
+  if (reduce || !('IntersectionObserver' in window)) { els.forEach(function(el){el.classList.add('in')}); return; }
+  var io = new IntersectionObserver(function(en){
+    en.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } });
+  }, {threshold:.06});
+  els.forEach(function(el){ io.observe(el); });
+})();
+</script>
+</body>
+</html>
